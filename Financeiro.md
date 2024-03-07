@@ -6,8 +6,6 @@ Para visualizar as informações de uma parcela:
 2. Clique com o botão direito para acessar a opção "Histórico do Lançamento".
 3. Uma tela com todas as modificações realizadas no lançamento será exibida.
 4. Duplo clique sobre o registro para ver o histórico detalhado, incluindo o usuário responsável.
----
-## **Problemas Comuns no Financeiro**
 ### **Não consigo localizar a parcela no financeiro**
 - Verifique se a venda foi faturada, pois as parcelas são enviadas ao financeiro após o faturamento.
 - Na tela do "Financeiro", use "Opções de Consulta" no painel direito.

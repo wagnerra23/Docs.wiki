@@ -10,12 +10,11 @@
 
 ### **As parcelas geradas na venda não conferem com o que está sendo exibido no financeiro.**
 - Após o faturamento da venda é possível alterar as respectivas parcelas diretamente pelo financeiro.
-- As alterações efetuadas podem ser conferidas através do clique com o botão direito sobre o lançamento, selecionando a opção “Histórico do Lançamento”.
-#### **Aplicativo Associado: Financeiro**
+- As alterações efetuadas podem ser conferidas através do clique com o botão direito sobre o lançamento, selecionando a opção “Histórico do Lançamento”. <p>**Aplicativo Associado: Financeiro**
 
 ### **Ao abrir a tela de venda não aparece nada.**
 - O layout da tela não está selecionado. 
 - Para ativá-lo segure as teclas Ctrl + F12
 - Posteriormente clique no ícone da engrenagem localizado no canto inferior da tela 
-- Selecione a opção Layout →  Salvar Layout Atual para salvar o layout ativado. 
-#### **Aplicativo Associado: Pedido de Venda, Proposta**
+- Selecione a opção Layout →  Salvar Layout Atual para salvar o layout ativado. <p>
+ **Aplicativo Associado: Pedido de Venda, Proposta**

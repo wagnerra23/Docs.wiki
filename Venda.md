@@ -5,8 +5,8 @@
 - Aberta a tela, clique em “Cancelar” e “Confirme” a alteração para o cancelamento do boleto. 
 - Em seguida, abra o cadastro da venda e cancele o faturamento para realizar a alteração desejada. 
 - Fature novamente a venda para lançar as parcelas no financeiro.
-- E finalizando o processo, novos boletos precisarão ser gerados.
-#### **Aplicativo Associado: Boletos, Financeiro**
+- E finalizando o processo, novos boletos precisarão ser gerados. <p>
+**Aplicativo Associado: Boletos, Financeiro**
 
 ### **As parcelas geradas na venda não conferem com o que está sendo exibido no financeiro.**
 - Após o faturamento da venda é possível alterar as respectivas parcelas diretamente pelo financeiro.

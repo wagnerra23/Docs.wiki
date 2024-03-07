@@ -1,11 +1,11 @@
-## **O Lançamento está como "Previsão". Como remover?**
- - Para remover o status de ativo previsão de um lançamento, basta clicar sobre ele e com o botão direito do mouse selecionar a opção "Reativar Lançamento"
- ## **Financeiro - Visualização de Informações da Parcela**
-Para visualizar as informações de uma parcela:
-1. Selecione o lançamento desejado.
-2. Clique com o botão direito para acessar a opção "Histórico do Lançamento".
-3. Uma tela com todas as modificações realizadas no lançamento será exibida.
-4. Duplo clique sobre o registro para ver o histórico detalhado, incluindo o usuário responsável.
+## **O Lançamento está como "Ativo Previsão". Como remover?**
+- Para remover o status de ativo previsão clique sobre o lançamento desejado
+- Com o botão direito do mouse selecione a opção "Reativar Lançamento"
+ ## **Como visualizar as informações de uma parcela:**
+- Selecione o lançamento desejado.
+- Clique com o botão direito para acessar a opção "Histórico do Lançamento".
+- Uma tela com todas as modificações realizadas no lançamento será exibida.
+- Duplo clique sobre o registro para ver o histórico detalhado, incluindo o usuário responsável.
 ### **Não consigo localizar a parcela no financeiro**
 - Verifique se a venda foi faturada, pois as parcelas são enviadas ao financeiro após o faturamento.
 - Na tela do "Financeiro", use "Opções de Consulta" no painel direito.

@@ -7,7 +7,7 @@ Para visualizar as informações de uma parcela:
 3. Uma tela com todas as modificações realizadas no lançamento será exibida.
 4. Duplo clique sobre o registro para ver o histórico detalhado, incluindo o usuário responsável.
 ---
-## **Problemas Comuns no Financeiro**
+
 ### **Não consigo localizar a parcela no financeiro**
 - Verifique se a venda foi faturada, pois as parcelas são enviadas ao financeiro após o faturamento.
 - Na tela do "Financeiro", use "Opções de Consulta" no painel direito.
@@ -19,4 +19,11 @@ Para visualizar as informações de uma parcela:
 ### **Mensagem ao tentar receber uma parcela: "Há parcelas anteriores a serem recebidas"**
 - As parcelas devem ser recebidas na sequência de criação.
 - Para alterar essa regra, acesse as configurações no ícone de engrenagem no canto superior direito da tela do "Financeiro".
-- Na aba "Financeiro", ajuste a configuração "Recebimento – Permitir Recebimento de parcela" conforme necessário.
+- Na aba "Financeiro", ajuste a configuração "Recebimento – Permitir Recebimento de parcela" conforme necessário.<p>
+
+### **Pergunta**
+- Resposta
+-
+-
+- <p>
+#### **Aplicativo Associado: Aplicativo**

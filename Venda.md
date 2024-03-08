@@ -18,3 +18,57 @@
 - Posteriormente clique no ícone da engrenagem localizado no canto inferior da tela 
 - Selecione a opção Layout →  Salvar Layout Atual para salvar o layout ativado. <p>
  **Aplicativo Associado: Pedido de Venda, Proposta**
+
+### **Pergunta**
+-Resposta
+-
+-<p>
+**Aplicativo Associado: **
+
+### **Pergunta**
+-Resposta
+-
+-<p>
+**Aplicativo Associado: **
+
+### **Pergunta**
+-Resposta
+-
+-<p>
+**Aplicativo Associado: **
+
+### **Pergunta**
+-Resposta
+-
+-<p>
+**Aplicativo Associado: **
+
+### **Pergunta**
+-Resposta
+-
+-<p>
+**Aplicativo Associado: **
+
+### **Pergunta**
+-Resposta
+-
+-<p>
+**Aplicativo Associado: **
+
+### **Pergunta**
+-Resposta
+-
+-<p>
+**Aplicativo Associado: **
+
+### **Pergunta**
+-Resposta
+-
+-<p>
+**Aplicativo Associado: **
+
+### **Pergunta**
+-Resposta
+-
+-<p>
+**Aplicativo Associado: **

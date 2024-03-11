@@ -1,5 +1,5 @@
 
-###  **Como alterar uma venda já faturada e com boletos emitidos?** 
+##  **Como alterar uma venda já faturada e com boletos emitidos?** 
 1.  Na Tela do “Financeiro” localize o boleto e clique em “Alterar” no painel direito da tela.
 2.  Posteriormente, clique no botão de “seta azul” para abrir as configurações do boleto.
 3.  Aberta a tela, clique em “Cancelar” e “Confirme” a alteração para o cancelamento do boleto. 
@@ -8,79 +8,79 @@
 6.  E finalizando o processo, novos boletos precisarão ser gerados. <p>
 **Aplicativo Associado: Boletos, Financeiro**
 
-### **As parcelas geradas na venda não conferem com o que está sendo exibido no financeiro.**
+## **As parcelas geradas na venda não conferem com o que está sendo exibido no financeiro.**
 1. Após o faturamento da venda é possível alterar as respectivas parcelas diretamente pelo financeiro.
 2. As alterações efetuadas podem ser conferidas através do clique com o botão direito sobre o lançamento, selecionando a opção “Histórico do Lançamento”. <p>**Aplicativo Associado: Financeiro**
 
-### **Ao abrir a tela de venda não aparece nada.**
+## **Ao abrir a tela de venda não aparece nada.**
 1. O layout da tela não está selecionado. 
 2. Para ativá-lo segure as teclas Ctrl + F12
 3. Posteriormente clique no ícone da engrenagem localizado no canto inferior da tela 
 4. Selecione as opções "Layout" e "Salvar Layout Atual" para salvar o layout aplicado. <p>
  **Aplicativo Associado: Pedido de Venda, Proposta**
 
-### **Onde posso visualizar todos os processos que aconteceram na venda?**
+## **Onde posso visualizar todos os processos que aconteceram na venda?**
 1. No cadastro da venda existe a aba “Atividade”.
 2. Acessando-a e dando duplo clique sobre o registro será exibido todo o histórico da venda.
 -<p>
 **Aplicativo Associado: Pedido de Venda, Proposta**
 
-### **Como alterar uma venda faturada?**
+## **Como alterar uma venda faturada?**
 1. Para realizar alterações em uma venda faturada é preciso primeiramente efetuar o cancelamento do faturamento
 2. Clicando sobre o botão “Cancelar Fatura” a venda será aberta para edição.
 3. Caso as parcelas da venda estiverem como recebidas e o caixa do dia já estiver fechado, não será possível cancelar o faturamento.<p>
 
-### **Ao faturar a venda consta que o caixa do dia está fechado mesmo após abrí-lo.**
+## **Ao faturar a venda consta que o caixa do dia está fechado mesmo após abrí-lo.**
 1. Primeiramente é necessário conferir se o caixa do dia está de fato aberto.
 2. Caso esteja, no cadastro na venda, selecionando a aba “Financeiro” é necessário excluir as parcelas e gerá-las novamente.
 3. Posteriormente basta finalizar o processo clicando em "Faturar" <p>
 
-### **Como duplicar uma venda?**
+## **Como duplicar uma venda?**
 1. No cadastro da venda a ser duplicada clique sobre o botão “Menu” e selecione a opção “Duplicar Pedido”
 2. Exibida a janela informe ao menos o tipo da venda e clique em "Confirmar" para efetuar a duplicação.  
 3. Para finalizar o processo, clique em “Confirmar”(Painel Lateral Direito) para salvar o novo registro no sistema.<p>
 **Aplicativo Associado: Proposta, Pedido de Venda**
 
-### **É possível que venda já abra com um tipo definido?**
+## **É possível que venda já abra com um tipo definido?**
 1. Sim. Abra o cadastro da venda e selecione o tipo desejado. 
 2. Após, clique sobre o ícone de engrenagem localizado no canto inferior direito da tela
 3. Ative a opção “Definir este tipo de venda como Padrão”. <p>
 
-### **Na venda é exibida a mensagem: A soma das parcelas difere do total da venda.**
+## **Na venda é exibida a mensagem: A soma das parcelas difere do total da venda.**
 1. Mensagem exibida quando após a geração das parcelas, o valor total da venda foi modificado.
 2. Acesse a aba “Financeiro” e clique em "Gerar Parcelas" para atualizar o valor das parcelas
 
-### **Criei um novo tipo de venda, mas ele não aparece.**
+## **Criei um novo tipo de venda, mas ele não aparece.**
 1. No módulo Venda, acesse a tela "Tipo de Venda"
 2. Abra o cadastro do novo tipo de venda criado
 3. Verifique se no campo "Modelo" a opção "Venda" está selecionada.<p>
 **Aplicativo Associado: Proposta**
 
-### **Pergunta**
+## **Pergunta**
 -Resposta
 -
 -<p>
 **Aplicativo Associado: **
 
-### **Pergunta**
+## **Pergunta**
 -Resposta
 -
 -<p>
 **Aplicativo Associado: **
 
-### **Pergunta**
+## **Pergunta**
 -Resposta
 -
 -<p>
 **Aplicativo Associado: **
 
-### **Pergunta**
+## **Pergunta**
 -Resposta
 -
 -<p>
 **Aplicativo Associado: **
 
-### **Pergunta**
+## **Pergunta**
 -Resposta
 -
 -<p>

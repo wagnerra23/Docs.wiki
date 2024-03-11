@@ -56,32 +56,86 @@
 3. Verifique se no campo "Modelo" a opção "Venda" está selecionada.<p>
 **Aplicativo Associado: Proposta**
 
+## **Ao lançar produto na venda é exibida a mensagem: Produto não pode ser vendido**
+1. O produto está com a configuração desmarcada.
+2. Acesse o “Cadastro do Produto”
+3. Localize o bloco “Custos e Formação de Preço” e habilite a opção “Pode Vender”<p>
+**Aplicativo Associado: Produto**
+
 ## **Pergunta**
--Resposta
--
--<p>
+1.Resposta
+2.
+3.<p>
 **Aplicativo Associado: **
 
 ## **Pergunta**
--Resposta
--
--<p>
+1.Resposta
+2.
+3.<p>
 **Aplicativo Associado: **
 
 ## **Pergunta**
--Resposta
--
--<p>
+1.Resposta
+2.
+3.<p>
 **Aplicativo Associado: **
 
 ## **Pergunta**
--Resposta
--
--<p>
+1.Resposta
+2.
+3.<p>
 **Aplicativo Associado: **
 
 ## **Pergunta**
--Resposta
--
--<p>
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
 **Aplicativo Associado: **

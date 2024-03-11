@@ -16,14 +16,14 @@
 - O layout da tela não está selecionado. 
 - Para ativá-lo segure as teclas Ctrl + F12
 - Posteriormente clique no ícone da engrenagem localizado no canto inferior da tela 
-- Selecione a opção Layout →  Salvar Layout Atual para salvar o layout ativado. <p>
+- Selecione as opções "Layout" e "Salvar Layout Atual" para salvar o layout aplicado. <p>
  **Aplicativo Associado: Pedido de Venda, Proposta**
 
-### **Pergunta**
--Resposta
--
+### **Onde posso visualizar todos os processos que aconteceram na venda?**
+- No cadastro da venda existe a aba “Atividade”.
+- Acessando-a e dando duplo clique sobre o registro será exibido todo o histórico da venda.
 -<p>
-**Aplicativo Associado: **
+**Aplicativo Associado: Pedido de Venda, Proposta**
 
 ### **Pergunta**
 -Resposta

@@ -25,7 +25,7 @@
 -<p>
 **Aplicativo Associado: Pedido de Venda, Proposta**
 
-**### **Como alterar uma venda faturada?****
+### **Como alterar uma venda faturada?**
 1. Para realizar alterações em uma venda faturada é preciso primeiramente efetuar o cancelamento do faturamento
 2. Clicando sobre o botão “Cancelar Fatura” a venda será aberta para edição.
 3. Caso as parcelas da venda estiverem como recebidas e o caixa do dia já estiver fechado, não será possível cancelar o faturamento.<p>

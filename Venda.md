@@ -62,11 +62,14 @@
 3. Localize o bloco “Custos e Formação de Preço” e habilite a opção “Pode Vender”<p>
 **Aplicativo Associado: Produto**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Na venda não é possível inserir as medidas no produto/serviço**
+1. Checar no “Cadastro do Produto” qual é a unidade de medida do produto.
+2. Caso ele esteja em outra unidade de medida, é recomendável realizar um novo cadastro com a unidade desejada, evitando assim divergências no estoque.
+3. Caso ainda não apareçam os campos, ir no módulo “Produto” e acessar a tela de “Unidades”
+4. Abra o “Cadastro da Unidade” desejada e cheque se os campos de medida desejados estão marcados.
+5. Caso não estejam, marque as opções desejadas e retorne ao cadastro do produto 
+6. Altere a unidade novamente e clique em "Confirmar" para atualizar a informação.<p>
+**Aplicativo Associado: Produto**
 
 ## **Pergunta**
 1.Resposta

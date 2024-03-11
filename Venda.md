@@ -35,11 +35,11 @@
 - Caso esteja, no cadastro na venda, selecionando a aba “Financeiro” é necessário excluir as parcelas e gerá-las novamente.
 - Posteriormente basta finalizar o processo clicando em "Faturar" <p>
 
-### **Pergunta**
--Resposta
--
--<p>
-**Aplicativo Associado: **
+### **Como duplicar uma venda?**
+- No cadastro da venda a ser duplicada clique sobre o botão “Menu” e selecione a opção “Duplicar Pedido”
+- Exibida a janela informe ao menos o tipo da venda e clique em "Confirmar" para efetuar a duplicação.  
+- Para finalizar o processo, clique em “Confirmar”(Painel Lateral Direito) para salvar o novo registro no sistema.<p>
+**Aplicativo Associado: Proposta, Pedido de Venda**
 
 ### **Pergunta**
 -Resposta

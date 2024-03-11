@@ -1,93 +1,96 @@
 
 ##  **Como alterar uma venda já faturada e com boletos emitidos?** 
-1.  Na Tela do “Financeiro” localize o boleto e clique em “Alterar” no painel direito da tela.
-2.  Posteriormente, clique no botão de “seta azul” para abrir as configurações do boleto.
-3.  Aberta a tela, clique em “Cancelar” e “Confirme” a alteração para o cancelamento do boleto. 
-4.  Em seguida, abra o cadastro da venda e cancele o faturamento para realizar a alteração desejada. 
-5.  Fature novamente a venda para lançar as parcelas no financeiro.
-6.  E finalizando o processo, novos boletos precisarão ser gerados. <p>
+1.  Na Tela do “Financeiro” localize o boleto e clique em “Alterar” no painel direito da tela
+2.  Posteriormente, clique no botão de “seta azul” para abrir as configurações do boleto
+3.  Aberta a tela, clique em “Cancelar” e “Confirme” a alteração para o cancelamento do boleto
+4.  Em seguida, abra o cadastro da venda e cancele o faturamento para realizar a alteração desejada
+5.  Fature novamente a venda para lançar as parcelas no financeiro
+6.  E finalizando o processo, novos boletos precisarão ser gerados <p>
 **Aplicativo Associado: Boletos, Financeiro**
 
-## **As parcelas geradas na venda não conferem com o que está sendo exibido no financeiro.**
-1. Após o faturamento da venda é possível alterar as respectivas parcelas diretamente pelo financeiro.
-2. As alterações efetuadas podem ser conferidas através do clique com o botão direito sobre o lançamento, selecionando a opção “Histórico do Lançamento”. <p>**Aplicativo Associado: Financeiro**
+## **As parcelas geradas na venda não conferem com o que está sendo exibido no financeiro**
+1. Após o faturamento da venda é possível alterar as respectivas parcelas diretamente pelo financeiro
+2. As alterações efetuadas podem ser conferidas através do clique com o botão direito sobre o lançamento, selecionando a opção “Histórico do Lançamento” <p>**Aplicativo Associado: Financeiro**
 
 ## **Ao abrir a tela de venda não aparece nada.**
 1. O layout da tela não está selecionado. 
 2. Para ativá-lo segure as teclas Ctrl + F12
 3. Posteriormente clique no ícone da engrenagem localizado no canto inferior da tela 
-4. Selecione as opções "Layout" e "Salvar Layout Atual" para salvar o layout aplicado. <p>
+4. Selecione as opções "Layout" e "Salvar Layout Atual" para salvar o layout aplicado <p>
  **Aplicativo Associado: Pedido de Venda, Proposta**
 
 ## **Onde posso visualizar todos os processos que aconteceram na venda?**
-1. No cadastro da venda existe a aba “Atividade”.
-2. Acessando-a e dando duplo clique sobre o registro será exibido todo o histórico da venda.
--<p>
+1. No cadastro da venda existe a aba “Atividade”
+2. Acessando-a e dando duplo clique sobre o registro será exibido todo o histórico da venda<p>
 **Aplicativo Associado: Pedido de Venda, Proposta**
 
 ## **Como alterar uma venda faturada?**
 1. Para realizar alterações em uma venda faturada é preciso primeiramente efetuar o cancelamento do faturamento
-2. Clicando sobre o botão “Cancelar Fatura” a venda será aberta para edição.
-3. Caso as parcelas da venda estiverem como recebidas e o caixa do dia já estiver fechado, não será possível cancelar o faturamento.<p>
+2. Clicando sobre o botão “Cancelar Fatura” a venda será aberta para edição
+3. Caso as parcelas da venda estiverem como recebidas e o caixa do dia já estiver fechado, não será possível cancelar o faturamento<p>
 
-## **Ao faturar a venda consta que o caixa do dia está fechado mesmo após abrí-lo.**
-1. Primeiramente é necessário conferir se o caixa do dia está de fato aberto.
-2. Caso esteja, no cadastro na venda, selecionando a aba “Financeiro” é necessário excluir as parcelas e gerá-las novamente.
+## **Ao faturar a venda consta que o caixa do dia está fechado mesmo após abrí-lo**
+1. Primeiramente é necessário conferir se o caixa do dia está de fato aberto
+2. Caso esteja, no cadastro na venda, selecionando a aba “Financeiro” é necessário excluir as parcelas e gerá-las novamente
 3. Posteriormente basta finalizar o processo clicando em "Faturar" <p>
 
 ## **Como duplicar uma venda?**
 1. No cadastro da venda a ser duplicada clique sobre o botão “Menu” e selecione a opção “Duplicar Pedido”
-2. Exibida a janela informe ao menos o tipo da venda e clique em "Confirmar" para efetuar a duplicação.  
-3. Para finalizar o processo, clique em “Confirmar”(Painel Lateral Direito) para salvar o novo registro no sistema.<p>
+2. Exibida a janela informe ao menos o tipo da venda e clique em "Confirmar" para efetuar a duplicação  
+3. Para finalizar o processo, clique em “Confirmar”(Painel Lateral Direito) para salvar o novo registro no sistema<p>
 **Aplicativo Associado: Proposta, Pedido de Venda**
 
 ## **É possível que venda já abra com um tipo definido?**
-1. Sim. Abra o cadastro da venda e selecione o tipo desejado. 
+1. Sim. Abra o cadastro da venda e selecione o tipo desejado 
 2. Após, clique sobre o ícone de engrenagem localizado no canto inferior direito da tela
-3. Ative a opção “Definir este tipo de venda como Padrão”. <p>
+3. Ative a opção “Definir este tipo de venda como Padrão” <p>
 
-## **Na venda é exibida a mensagem: A soma das parcelas difere do total da venda.**
-1. Mensagem exibida quando após a geração das parcelas, o valor total da venda foi modificado.
+## **Na venda é exibida a mensagem: A soma das parcelas difere do total da venda**
+1. Mensagem exibida quando após a geração das parcelas, o valor total da venda foi modificado
 2. Acesse a aba “Financeiro” e clique em "Gerar Parcelas" para atualizar o valor das parcelas
 
-## **Criei um novo tipo de venda, mas ele não aparece.**
+## **Criei um novo tipo de venda, mas ele não aparece**
 1. No módulo Venda, acesse a tela "Tipo de Venda"
 2. Abra o cadastro do novo tipo de venda criado
-3. Verifique se no campo "Modelo" a opção "Venda" está selecionada.<p>
+3. Verifique se no campo "Modelo" a opção "Venda" está selecionada<p>
 **Aplicativo Associado: Proposta**
 
 ## **Ao lançar produto na venda é exibida a mensagem: Produto não pode ser vendido**
-1. O produto está com a configuração desmarcada.
+1. O produto está com a configuração desmarcada
 2. Acesse o “Cadastro do Produto”
 3. Localize o bloco “Custos e Formação de Preço” e habilite a opção “Pode Vender”<p>
 **Aplicativo Associado: Produto**
 
 ## **Na venda não é possível inserir as medidas no produto/serviço**
-1. Checar no “Cadastro do Produto” qual é a unidade de medida do produto.
-2. Caso ele esteja em outra unidade de medida, é recomendável realizar um novo cadastro com a unidade desejada, evitando assim divergências no estoque.
+1. Checar no “Cadastro do Produto” qual é a unidade de medida do produto
+2. Caso ele esteja em outra unidade de medida, é recomendável realizar um novo cadastro com a unidade desejada, evitando assim divergências no estoque
 3. Caso ainda não apareçam os campos, ir no módulo “Produto” e acessar a tela de “Unidades”
-4. Abra o “Cadastro da Unidade” desejada e cheque se os campos de medida desejados estão marcados.
+4. Abra o “Cadastro da Unidade” desejada e cheque se os campos de medida desejados estão marcados
 5. Caso não estejam, marque as opções desejadas e retorne ao cadastro do produto 
-6. Altere a unidade novamente e clique em "Confirmar" para atualizar a informação.<p>
+6. Altere a unidade novamente e clique em "Confirmar" para atualizar a informação<p>
 **Aplicativo Associado: Produto**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Não consigo salvar a impressão do orçamento/venda.**
+1. Cheque se na descrição dos produtos da venda ou no cadastro do cliente existem caracteres especiais('aspas') ou quebras de linha
+2. Remova os caracteres e confirme para atualizar a informação do cadastro 
+3. Remova o produto ou cliente do cadastro da venda
+4. Insira o cliente/produto novamente na venda e clique em "Confirmar"
+5. Efetue uma nova impressão e salve o arquivo <p>
+**Aplicativo Associado: Proposta, Pedido de Venda**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Como desfazer uma venda agrupada?**
+1. O processo para desagrupar as vendas é simples
+2. Acesse o cadastro da venda agrupadora
+3. Clique em "Excluir"
+4. As vendas anteriormente agrupadas retornarão para a tela de consulta, podendo serem agrupadas novamente<p>
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Não consigo encontrar uma venda**
+1. Primeiramente, cheque se existe um filtro de data aplicado (Emissão/Faturamento/Competência) e se este está correto
+2. Caso ainda não esteja localizando a venda, ela pode ter sido excluída
+3. Vendas excluídas adquirem o status de "Inativo Excluído"
+3. Na tela de consulta de venda aplique o filtro de “Arquivados” para verificar se a venda é exibida
+4. Localizada a venda, clique sobre ela e utilize a opção "Reativar" para removê-la dos arquivados <p>
+**Aplicativo Associado: Pedido de Venda, Proposta**
 
 ## **Pergunta**
 1.Resposta

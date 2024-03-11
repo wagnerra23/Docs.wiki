@@ -92,17 +92,23 @@
 4. Localizada a venda, clique sobre ela e utilize a opção "Reativar" para removê-la dos arquivados <p>
 **Aplicativo Associado: Pedido de Venda, Proposta**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **No cadastro da venda é exibida a mensagem: Cannot Perform this operation on a closed dataset**
+1. Mensagem exibida quando houve perda da conexão com o banco de dados
+2. Geralmente ocasionada por quedas de energia no servidor ou instabilidade na rede
+3. Feche o sistema 
+4. Verifique se o servidor está ligado e a conexão com a rede se encontra estável
+5. Acesse o sistema e execute a ação novamente. 
+6. Caso a mesma mensagem seja retornada, entre em a equipe de suporte<p>
+**Aplicativo Associado: Pedido de Venda, Proposta**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Na venda é exibida a mensagem: Há informações que não estão corretas, a operação será fechada para garantir a integridade do estoque. Erro:[FireDAC][Phys][IB]deadlock update conflicts with concurrent update concurrent transaction number is 000000000**
+1. Mensagem exibida quando existe duplicidade de ação, ou seja, outro usuário está alterando o mesmo registro
+2. Também é exibida em casos onde houve instabilidade na conexão ou queda de energia que comprometeu a segurança da operação
+3. Verifique se não existe outro usuário acessando o mesmo registro
+4. Se estiver, apenas um dos usuários deverá prosseguir alterando o registro
+5. Caso não, reinicie o servidor e verifique se a conexão de rede está funcionando normalmente 
+6. Se ainda sim a mesma mensagem continua sendo exibida, entre em contato com o suporte técnico <p>
+**Aplicativo Associado: Pedido de Venda, Proposta, Produto, Contato**
 
 ## **Pergunta**
 1.Resposta

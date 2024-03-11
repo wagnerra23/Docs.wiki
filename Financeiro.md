@@ -1,20 +1,20 @@
 ## **O Lançamento está como "Ativo Previsão". Como remover?**
-- Para remover o status de ativo previsão clique sobre o lançamento desejado
-- Com o botão direito do mouse selecione a opção "Reativar Lançamento"
+1. Para remover o status de ativo previsão clique sobre o lançamento desejado
+2. Com o botão direito do mouse selecione a opção "Reativar Lançamento"
  ## **Como visualizar as informações de uma parcela:**
-- Selecione o lançamento desejado.
-- Clique com o botão direito para acessar a opção "Histórico do Lançamento".
-- Uma tela com todas as modificações realizadas no lançamento será exibida.
-- Duplo clique sobre o registro para ver o histórico detalhado, incluindo o usuário responsável.
+1. Selecione o lançamento desejado.
+2. Clique com o botão direito para acessar a opção "Histórico do Lançamento".
+3. Uma tela com todas as modificações realizadas no lançamento será exibida.
+4. Duplo clique sobre o registro para ver o histórico detalhado, incluindo o usuário responsável.
 ### **Não consigo localizar a parcela no financeiro**
-- Verifique se a venda foi faturada, pois as parcelas são enviadas ao financeiro após o faturamento.
-- Na tela do "Financeiro", use "Opções de Consulta" no painel direito.
-- No campo "Status", selecione "TODOS" para buscar parcelas excluídas com status "Inativo Excluído".
-- Confira a conta selecionada e o tipo de data (Emissão/Pagamento/Vencimento) nos filtros da parte inferior esquerda da tela.
+1. Verifique se a venda foi faturada, pois as parcelas são enviadas ao financeiro após o faturamento.
+2. Na tela do "Financeiro", use "Opções de Consulta" no painel direito.
+3. No campo "Status", selecione "TODOS" para buscar parcelas excluídas com status "Inativo Excluído".
+4. Confira a conta selecionada e o tipo de data (Emissão/Pagamento/Vencimento) nos filtros da parte inferior esquerda da tela.
 ### **Alterações dos campos da tela do financeiro não são salvas**
-- A configuração do grid é salva ao fechar a tela. Se duas telas estiverem abertas, a última a ser fechada terá sua configuração mantida.
-- Abra apenas uma tela de consulta para realizar e salvar configurações do grid de informações.
+1. A configuração do grid é salva ao fechar a tela. Se duas telas estiverem abertas, a última a ser fechada terá sua configuração mantida.
+2. Abra apenas uma tela de consulta para realizar e salvar configurações do grid de informações.
 ### **Mensagem ao tentar receber uma parcela: "Há parcelas anteriores a serem recebidas"**
-- As parcelas devem ser recebidas na sequência de criação.
-- Para alterar essa regra, acesse as configurações no ícone de engrenagem no canto superior direito da tela do "Financeiro".
-- Na aba "Financeiro", ajuste a configuração "Recebimento – Permitir Recebimento de parcela" conforme necessário.
+1. As parcelas devem ser recebidas na sequência de criação.
+2. Para alterar essa regra, acesse as configurações no ícone de engrenagem no canto superior direito da tela do "Financeiro".
+3. Na aba "Financeiro", ajuste a configuração "Recebimento – Permitir Recebimento de parcela" conforme necessário.

@@ -110,16 +110,16 @@
 6. Se ainda sim a mesma mensagem continua sendo exibida, entre em contato com o suporte técnico <p>
 **Aplicativo Associado: Pedido de Venda, Proposta, Produto, Contato**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **É possível faturar uma venda sem valor?**
+1. Sim. Ao clicar em “Faturar” o sistema criará uma parcela referente a venda, mesmo que seu valor seja zerado<p>
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
+## **Como agrupar várias vendas para realizar o faturamento do valor final?**
+1. As vendas a serem agrupadas precisam ser do mesmo cliente
+2. Selecione as vendas desejadas
+3. Clique em "Faturar"
+4. Posteriormente, clique em "Sim" para prosseguir com o agrupamento
+5. Aberta a tela da nova venda, informe ao menos o tipo da venda e confirme a criação do agrupamento
+6. Clique novamente em "Confirmar" no painel lateral direito para salvar o novo registro no sistema <p>
 **Aplicativo Associado: **
 
 ## **Pergunta**

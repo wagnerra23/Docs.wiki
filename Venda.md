@@ -193,11 +193,15 @@
 5. Caso o status da nota seja "Não Autorizada", efetue uma nova emissão<p>
 **Aplicativo Associado: NF-e, NFC-e**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Na emissão da nota fiscal aparece a mensagem de IE inválida**
+1. A Inscrição Estadual informada no cadastro do cliente difere da registrada na SEFAZ
+2. Entre em contato com o cliente ou consulte a inscrição correta através do site [SINTEGRA](http://www.sintegra.gov.br/)
+3. Corrija a informação no cadastro do cliente e confirme antes de fechar o cadastro
+4. Retorne ao cadastro da venda
+5. Acesse a aba “Destinatário(Cliente)"
+6. Selecione a opção “Atualizar Pelo Cadastro” para atualizar a informação do cliente na venda
+7. Clique em "Confirmar" para salvar a alteração e prossiga com a emissão<p>
+**Aplicativo Associado: NF-e, NFS-e**
 
 ## **Pergunta**
 1.Resposta

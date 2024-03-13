@@ -58,7 +58,8 @@
 ## **Ao lançar produto na venda é exibida a mensagem: Produto não pode ser vendido**
 1. O produto está com a configuração desmarcada
 2. Acesse o “Cadastro do Produto”
-3. Localize o bloco “Custos e Formação de Preço” e habilite a opção “Pode Vender”<p>
+3. Localize o bloco “Custos e Formação de Preço” 
+4. Habilite a opção “Pode Vender”<p>
 **Aplicativo Associado: Produto**
 
 ## **Na venda não é possível inserir as medidas no produto/serviço**
@@ -184,11 +185,13 @@
 5. Caso o status da nota seja "Não Autorizada", efetue uma nova emissão <p>
 **Aplicativo Associado: NF-e, NFC-e**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Após a emissão a nota fiscal aparece como desconhecida**
+1. Servidor da SEFAZ apresentou instabilidade no momento da emissão
+2. Necessário aguardar alguns minutos e consultar o status da nota
+3. Para isso, no cadastro da venda selecione a aba "Nota Fiscal"
+4. Clique com o botão direito do mouse sobre a nota e utilize a opção “Consultar na SEFAZ”
+5. Caso o status da nota seja "Não Autorizada", efetue uma nova emissão<p>
+**Aplicativo Associado: NF-e, NFC-e**
 
 ## **Pergunta**
 1.Resposta

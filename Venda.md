@@ -151,7 +151,7 @@
 6. Realize os ajustes necessários e clique em "Tentar Conectar" para testar a conexão<p>
 **Aplicativo Associado: Anexos, Pedido de Venda**
 
-## **Lancei o produto na venda, mas o valor está errado.**
+## **Lancei o produto na venda, mas o valor está errado**
 1. O valor de venda do produto é definido pela nota de entrada
 2. Ou manualmente em seu cadastro
 3. O uso de tabelas de preço ocasiona alterações no preço de venda
@@ -212,10 +212,23 @@
 6. Retorne ao cadastro da venda e prossiga com a emissão<p>
 **Aplicativo Associado: NF-e, NFS-e**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
+## **Campos de CST e CFOP estão em vermelho no cadastro da venda**
+1. Após a inserção de todos os produtos na venda, realize uma rápida verificação
+2. Clique com o botão direito do mouse e selecione a opção → Nota Fiscal → Calcular todos os impostos
+3. Verifique se os campos foram preenchidos
+4. Caso não aconteça, as verificações abaixo precisam ser efetuadas
+5. Acesse o cadastro do produto e clique sobre o bloco "Tributos"
+6. Cheque se o campo "Cód. Grupo imposto" está preenchido"
+7. Estando preenchido, vá ao módulo "Fiscal" e acesse a opção "Natureza da Operação"
+8. Acesse o cadastro correspondente ao tipo de venda que está sendo efetuado
+9. Na aba "Grupos Vinculados" observe se o grupo informado no produto está listado 
+10. Caso não esteja, clique sobre o campo "Código do produto" e selecione o grupo de produto desejado
+11. Clique na seta para baixo para lançar o grupo na listagem
+12. Preencha as informações de CST, CFOP Dentro do Estado, CFOP Fora do Estado e Consumidor Final
+13. Finalizado o preenchimento, clique em "Confirmar" para salvar as alterações
+14. Após, é necessário verificar se o tipo de venda selecionado está ligado à Natureza de Operação Correspondente
+15. Para isso, acesse o módulo venda e clique na opção "Tipo de Venda" 
+16. Acesse o cadastro correspondente e cheque se o campo "Natureza de Operação" está preenchido<p>
 **Aplicativo Associado: **
 
 ## **Pergunta**

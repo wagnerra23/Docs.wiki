@@ -203,11 +203,14 @@
 7. Clique em "Confirmar" para salvar a alteração e prossiga com a emissão<p>
 **Aplicativo Associado: NF-e, NFS-e**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Ao emitir a nota fiscal, é retornado o erro “Out of Memory”**
+1. Mensagem exibida quando a logo da empresa possui o tamanho maior que o permitido ou quando a máquina não possuí memória RAM suficiente.
+2. Para solucionar a questão da logo é necessário alterar seu tamanho 
+3. Acesse o módulo Empresa → Sua Empresa → Cadastro da Empresa  → Logo Empresa 
+4. Insira a nova logo com tamanho correto
+5. Tamanho aproximado da logo: 200 kb Formato: bmp
+6. Retorne ao cadastro da venda e prossiga com a emissão<p>
+**Aplicativo Associado: NF-e, NFS-e**
 
 ## **Pergunta**
 1.Resposta

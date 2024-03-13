@@ -134,17 +134,21 @@
 4. Realize a impressão novamente<p>
 **Aplicativo Associado: Pedido de Venda, Proposta**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Alterei os campos da consulta de venda, mas não salvou**
+1. A configuração do grid de informações é salva no momento em que a tela é fechada
+2. Existindo duas telas de consulta de venda abertas e a modificação ter sido realizada na primeira tela e esta seja fechada 
+3. A configuração que valerá será a da segunda tela, que será a última a ser fechada
+4. Portanto, é necessário que seja aberta apenas uma tela para a realização da configuração do grid de informações<p>
+**Aplicativo Associado: Pedido de Venda, Proposta**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Os arquivos inseridos na aba anexos da venda não estão aparecendo nas outras máquinas**
+1. Acesse a aba “Anexos” da venda
+2. Clique no ícone de engrenagem para exibir as configurações dos anexos
+3. Verifique se a opção “Pasta na Rede” está selecionada  
+4. E se no campo “caminho server” está especificado o caminho da pasta no servidor onde serão salvos os arquivos
+5. Exemplo do caminho: “NOMEOUIPSERVIDOR:C:\WR Sistema\Fotos\”
+6. Realize os ajustes necessários e clique em "Tentar Conectar" para testar a conexão<p>
+**Aplicativo Associado: Anexos, Pedido de Venda**
 
 ## **Pergunta**
 1.Resposta

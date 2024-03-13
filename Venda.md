@@ -150,11 +150,15 @@
 6. Realize os ajustes necessários e clique em "Tentar Conectar" para testar a conexão<p>
 **Aplicativo Associado: Anexos, Pedido de Venda**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Lancei o produto na venda, mas o valor está errado.**
+1. O valor de venda do produto é definido pela nota de entrada
+2. Ou manualmente em seu cadastro
+3. O uso de tabelas de preço ocasiona alterações no preço de venda
+4. Assim como utilização de "Variações"
+5. Verifique se o produto não está associado a nenhuma tabela de preço
+6. Para isso acesse o módulo Produto -> Cadastro do Produto -> Bloco Tabelas de Preço
+7. Para checar se o produto possuí variação de preço acesse o módulo Produto -> Variação por (Tamanho/Cor/Preço) -> Cadastro da Variação -> Bloco Variação<p>
+**Aplicativo Associado: Pedido de Venda, Proposta, Produto, Grade**
 
 ## **Pergunta**
 1.Resposta

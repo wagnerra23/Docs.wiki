@@ -160,23 +160,29 @@
 7. Para checar se o produto possuí variação de preço acesse o módulo Produto -> Variação por (Tamanho/Cor/Preço) -> Cadastro da Variação -> Bloco Variação<p>
 **Aplicativo Associado: Pedido de Venda, Proposta, Produto, Grade**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Inscrição estadual do cliente foi atualizada, porém na emissão da nota continua constando como inválida**
+1. A venda foi aberta antes da alteração no cadastro do cliente
+2. Desta forma é necessário acessar a aba “Destinatário(Cliente)"
+3. E clicar em “Atualizar pelo Cadastro” para atualizar os dados do cliente
+4. Posteriormente basta clicar em “Confirmar” para salvar as alterações e prosseguir com a emissão da nota <p>
+**Aplicativo Associado: NF-e, NFS-e**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Como alterar uma venda com nota fiscal?**
+1. Acesse o cadastro da venda
+2. Remova o número da nota fiscal do campo "Nota Fiscal" 
+3. Clique em "Confirmar"
+4. Realize as alterações desejadas
+5. Insira novamente o número da nota no campo
+6. Clique em "Confirmar" para salvar as alterações<p>
+**Aplicativo Associado: NF-e, NFS-e, NFC-e**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Na emissão da nota fiscal apareceu a mensagem: Rejeição 999: Erro não catalogado**
+1. A mensagem indica uma instabilidade no servidor da SEFAZ
+2. Necessário aguardar alguns minutos e consultar o status da nota
+3. Para isso, no cadastro da venda selecione a aba "Nota Fiscal"
+4. Clique com o botão direito do mouse sobre a nota e utilize a opção “Consultar na SEFAZ”
+5. Caso o status da nota seja "Não Autorizada", efetue uma nova emissão <p>
+**Aplicativo Associado: NF-e, NFC-e**
 
 ## **Pergunta**
 1.Resposta

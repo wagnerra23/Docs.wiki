@@ -114,12 +114,54 @@
 1. Sim. Ao clicar em “Faturar” o sistema criará uma parcela referente a venda, mesmo que seu valor seja zerado<p>
 
 ## **Como agrupar várias vendas para realizar o faturamento do valor final?**
-1. As vendas a serem agrupadas precisam ser do mesmo cliente
+1. As vendas a serem agrupadas devem ser do mesmo cliente
 2. Selecione as vendas desejadas
 3. Clique em "Faturar"
 4. Posteriormente, clique em "Sim" para prosseguir com o agrupamento
-5. Aberta a tela da nova venda, informe ao menos o tipo da venda e confirme a criação do agrupamento
+5. Aberta a tela de cadastro de venda, informe ao menos o tipo da venda e confirme a criação do agrupamento
 6. Clique novamente em "Confirmar" no painel lateral direito para salvar o novo registro no sistema <p>
+
+## **Como duplicar uma venda que foi agrupada?**
+1. Acesse o cadastro da venda desejada
+2. Clique sobre o botão "Menu" e selecione a opção "Duplicar Pedido"
+3. Aberta a tela de cadastro de venda, informe ao menos o tipo da venda e confirme a criação da nova venda
+4. Clique novamente em "Confirmar" no painel lateral direito para salvar o novo registro no sistema<p>
+
+## **Na impressão da venda a ordem das parcelas está incorreta**
+1. Acesse a aba "Financeiro" da venda
+2. Verifique a ordem das parcelas
+3. Caso esteja fora de ordem, clique sobre o campo "Ordem" para ajustá-la
+4. Realize a impressão novamente<p>
+**Aplicativo Associado: Pedido de Venda, Proposta**
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
 **Aplicativo Associado: **
 
 ## **Pergunta**
@@ -151,3 +193,46 @@
 2.
 3.<p>
 **Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+

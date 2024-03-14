@@ -232,14 +232,17 @@
 17. Acesse o cadastro correspondente e cheque se o campo "Natureza de Operação" está preenchido corretamente
 18. Feitas as correções, retorne ao cadastro da venda
 19. Mude o campo "Tipo", confirme e alterne novamente para o tipo de venda correto para que as informações sejam atualizadas
-19. Após, na aba "Produtos/Serviços" clique com o botão direito do mouse e selecione a opção → Nota Fiscal → Calcular todos os impostos<p>
-**Aplicativo Associado: NF-e, NFC-e **
+19. Após, na aba "Produtos/Serviços" clique com o botão direito do mouse e selecione a opção → Nota Fiscal → Calcular todos os impostos
+20. Preenchidos os campos, basta prosseguir com a emissão<p>
+**Aplicativo Associado: NF-e, NFC-e**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Cancelei a nota fiscal e preciso emitir outra na mesma venda**
+1. Após o cancelamento, no cadastro da venda clique sobre a nota com o botão direito do mouse
+2. Selecione a opção “Consultar na Sefaz” para registrar como último evento o cancelamento da nota
+3. Remova o número do campo "Nota Fiscal"
+4. Clique em "Confirmar"
+5. Realize as alterações desejadas e prossiga com a emissão da nota<p>
+**Aplicativo Associado: NF-e, NFC-e**
 
 ## **Pergunta**
 1.Resposta

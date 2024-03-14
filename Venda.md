@@ -214,7 +214,7 @@
 
 ## **Campos de CST e CFOP estão em vermelho no cadastro da venda**
 1. Após a inserção de todos os produtos na venda, realize uma rápida verificação
-2. Clique com o botão direito do mouse e selecione a opção → Nota Fiscal → Calcular todos os impostos
+2. Na Aba "Produtos / Serviços" clique com o botão direito do mouse e selecione a opção → Nota Fiscal → Calcular todos os impostos
 3. Verifique se os campos foram preenchidos
 4. Caso não aconteça, as verificações abaixo precisam ser efetuadas
 5. Acesse o cadastro do produto e clique sobre o bloco "Tributos"
@@ -225,11 +225,15 @@
 10. Caso não esteja, clique sobre o campo "Código do produto" e selecione o grupo de produto desejado
 11. Clique na seta para baixo para lançar o grupo na listagem
 12. Preencha as informações de CST, CFOP Dentro do Estado, CFOP Fora do Estado e Consumidor Final
-13. Finalizado o preenchimento, clique em "Confirmar" para salvar as alterações
-14. Após, é necessário verificar se o tipo de venda selecionado está ligado à Natureza de Operação Correspondente
-15. Para isso, acesse o módulo venda e clique na opção "Tipo de Venda" 
-16. Acesse o cadastro correspondente e cheque se o campo "Natureza de Operação" está preenchido<p>
-**Aplicativo Associado: **
+13. Importante lembrar que caso a emissão de notas ocorra para ambos tipos de consumidor será necessário criar duas configurações de tributação por grupo de produto
+14. Finalizado o preenchimento, clique em "Confirmar" para salvar as alterações
+15. Após, é necessário verificar se o tipo de venda selecionado está ligado à Natureza de Operação correspondente
+16. Para isso, acesse o módulo venda e clique na opção "Tipo de Venda" 
+17. Acesse o cadastro correspondente e cheque se o campo "Natureza de Operação" está preenchido corretamente
+18. Feitas as correções, retorne ao cadastro da venda
+19. Mude o campo "Tipo", confirme e alterne novamente para o tipo de venda correto para que as informações sejam atualizadas
+19. Após, na aba "Produtos/Serviços" clique com o botão direito do mouse e selecione a opção → Nota Fiscal → Calcular todos os impostos<p>
+**Aplicativo Associado: NF-e, NFC-e **
 
 ## **Pergunta**
 1.Resposta

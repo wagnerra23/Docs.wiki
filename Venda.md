@@ -244,15 +244,20 @@
 5. Realize as alterações desejadas e prossiga com a emissão da nota<p>
 **Aplicativo Associado: NF-e, NFC-e**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Ao emitir a nota fiscal é exibida a mensagem: “BC ICMS difere do somatório dos itens”**
+1. No cadastro da venda vá na aba “Produtos e Serviços” e dê duplo clique sobre os produtos 
+2. Acessando a aba "Tributação – Dados Fiscais e Impostos" clique em "ICMS"
+3. Verifique se os campos estão preenchidos corretamente
+4. Existindo destaque de demais impostos, consulte sua contabilidade para verificar se os dados de tributação estão corretos
+5. Pois o destaque incorreto de outros valores pode resultar na mesma mensagem de erro
+5. Exemplo: Em casos de empresas do Simples Nacional, o valor de IPI não deve ser destacado em campo próprio
+6. O valor do IPI deve ser inserido no campo "Acréscimo" 
+7. E na aba “Nota Fiscal”, no campo “Dados Adicionais”, informar que o valor de IPI está somado no total da nota. <p>
+**Aplicativo Associado: NF-e**
 
 ## **Pergunta**
-1.Resposta
-2.
+1. 
+2. 
 3.<p>
 **Aplicativo Associado: **
 

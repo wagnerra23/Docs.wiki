@@ -255,10 +255,22 @@
 7. E na aba “Nota Fiscal”, no campo “Dados Adicionais”, informar que o valor de IPI está somado no total da nota. <p>
 **Aplicativo Associado: NF-e**
 
-## **Pergunta**
-1. 
-2. 
-3.<p>
+## **Ao emitir a nota fiscal, a tributação é alterada**
+1. A tributação definida no cadastro da natureza de operação, que está ligada ao tipo de venda selecionado é aplicada no momento da emissão
+2. Caso a tributação esteja incorreta, alguns pontos precisam ser verificados
+3. Acesse o cadastro do produto e selecione a bloco "Tributos"
+4. Verifique se o grupo informado no campo "Cod. Grupo Imposto" está correto
+5. Após, no módulo fiscal, acesse a tela "Natureza da Operação"
+6. Localize o cadastro do tipo de operação realizada (Exemplo: Venda de Mercadoria e dê duplo clique para abrí-lo
+7. Na aba "Grupos Vinculados" cheque se o grupo do produto está listado e a tributação informada está correta
+8. Faça as alterações necessárias, clique em "Confirmar" e feche a tela
+9. Posteriormente, no módulo de venda, acesse a tela "Tipo de Venda"
+10. Localize o cadastro do tipo de venda desejado e dê duplo clique para abrí-lo 
+11. Verifique se no campo "Natureza da Operação Padrão para Notas Fiscais" o cadastro da natureza de operação informado é o correto
+12. Faça a alteração, caso necessário, clique em "Confirmar" e feche a tela
+13. Retorne ao cadastro da venda 
+14. Mude o campo "Tipo", confirme e alterne novamente para o tipo de venda correto para que as informações sejam atualizadas
+15. Posteriormente basta prosseguir com a emissão da nota <p>
 **Aplicativo Associado: **
 
 ## **Pergunta**

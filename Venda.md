@@ -260,8 +260,9 @@
 2. Caso a tributação esteja incorreta, alguns pontos precisam ser verificados
 3. Acesse o cadastro do produto e selecione a bloco "Tributos"
 4. Verifique se o grupo informado no campo "Cod. Grupo Imposto" está correto
+5. Faça a alteração, caso necessário, clique em "Confirmar" e feche a tela
 5. Após, no módulo fiscal, acesse a tela "Natureza da Operação"
-6. Localize o cadastro do tipo de operação realizada (Exemplo: Venda de Mercadoria e dê duplo clique para abrí-lo
+6. Localize o cadastro do tipo de operação realizada (Exemplo: Venda de Mercadoria Recebida) e dê duplo clique para abrí-lo
 7. Na aba "Grupos Vinculados" cheque se o grupo do produto está listado e a tributação informada está correta
 8. Faça as alterações necessárias, clique em "Confirmar" e feche a tela
 9. Posteriormente, no módulo de venda, acesse a tela "Tipo de Venda"

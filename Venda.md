@@ -291,6 +291,7 @@
 8. Clique com o botão direito do mouse sobre produto
 9. Selecione a opção "Nota Fiscal -> Calcular todos os Impostos" 
 10. Clique em "Sim" para continuar
+11. Esse processo atualiza as informações do produto na venda
 11. Clique em "Confirmar" para salvar as alterações
 12. Prossiga com a emissão da nota<p>
 **Aplicativo Associado: NFC-e**

@@ -296,10 +296,28 @@
 12. Prossiga com a emissão da nota<p>
 **Aplicativo Associado: NFC-e**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
+## ** Na emissão da nota fiscal é exibida a mensagem: Falha na validação dos dados da nota: <det nItem ='1'> CFOP Nenhum valor informado ou Conteúdo inválido**
+1. Algum produto está sem a informação do CFOP exigida na emissão pela Sefaz
+2. O parâmetro nItem informa qual item da venda está com a informação faltante ou incorreta
+3. Neste caso algumas verificações precisam ser efetuadas
+4. Acesse o cadastro do produto e clique sobre o bloco "Tributos"
+5. Cheque se o campo "Cód. Grupo imposto" está preenchido"
+6. Estando preenchido, vá ao módulo "Fiscal" e acesse a opção "Natureza da Operação"
+7. Acesse o cadastro correspondente ao tipo de venda que está sendo efetuado
+8. Na aba "Grupos Vinculados" observe se o grupo informado no produto está listado 
+9. Caso não esteja, clique sobre o campo "Código do produto" e selecione o grupo de produto desejado
+10. Clique na seta para baixo para lançar o grupo na listagem
+11. Preencha as informações de CST, CFOP Dentro do Estado, CFOP Fora do Estado e Consumidor Final
+12. Importante lembrar que caso a emissão de notas ocorra para ambos tipos de consumidor será necessário criar duas configurações de tributação por grupo de produto
+13. Finalizado o preenchimento, clique em "Confirmar" para salvar as alterações
+14. Após, é necessário verificar se o tipo de venda selecionado está ligado à Natureza de Operação correspondente
+15. Para isso, acesse o módulo venda e clique na opção "Tipo de Venda" 
+16. Acesse o cadastro correspondente e cheque se o campo "Natureza de Operação" está preenchido corretamente
+17. Feitas as correções, retorne ao cadastro da venda
+18. Mude o campo "Tipo", confirme e alterne novamente para o tipo de venda correto para que as informações sejam atualizadas
+19. Após, na aba "Produtos/Serviços" clique com o botão direito do mouse e selecione a opção → Nota Fiscal → Calcular todos os impostos
+20. Preenchidos os campos, basta prosseguir com a emissão<p>
+
 **Aplicativo Associado: **
 
 ## **Pergunta**

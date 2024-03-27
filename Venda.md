@@ -280,10 +280,10 @@
 21. Por fim, prossiga com a emissão da nota
 **Aplicativo Associado: NFC-e **
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
+## **Na emissão da nota fiscal é exibida a mensagem: Falha na validação dos dados da nota: <det nItem ='1'> Código NCM Nenhum valor informado ou Conteúdo inválido**
+1. Algum produto está sem o código NCM exigido na emissão da nota pela Sefaz
+2. O parâmetro "nItem" informa qual item da venda está com a informação faltante ou incorreta.
+3. <p>
 **Aplicativo Associado: **
 
 ## **Pergunta**

@@ -272,6 +272,36 @@
 13. Retorne ao cadastro da venda 
 14. Mude o campo "Tipo", confirme e alterne novamente para o tipo de venda correto para que as informações sejam atualizadas
 15. Posteriormente basta prosseguir com a emissão da nota <p>
+16. Importante: Se a tributação foi alterada manualmente e deve ser mantida durante a emissão siga os passos a seguir
+17. Dê duplo clique sobre o produto
+18. Selecione a aba "Tributação - Dados Fiscais e Impostos"
+19. Marque a opção "Não Recalcular Impostos na Impressão da Nota"
+20. Confirme a alteração e repita o processo nos produtos desejados
+21. Por fim, prossiga com a emissão da nota
+**Aplicativo Associado: NFC-e **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
 **Aplicativo Associado: **
 
 ## **Pergunta**
@@ -297,4 +327,317 @@
 2.
 3.<p>
 **Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
 

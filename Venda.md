@@ -278,13 +278,22 @@
 19. Marque a opção "Não Recalcular Impostos na Impressão da Nota"
 20. Confirme a alteração e repita o processo nos produtos desejados
 21. Por fim, prossiga com a emissão da nota
-**Aplicativo Associado: NFC-e **
+**Aplicativo Associado: NFC-e**
 
 ## **Na emissão da nota fiscal é exibida a mensagem: Falha na validação dos dados da nota: <det nItem ='1'> Código NCM Nenhum valor informado ou Conteúdo inválido**
 1. Algum produto está sem o código NCM exigido na emissão da nota pela Sefaz
 2. O parâmetro "nItem" informa qual item da venda está com a informação faltante ou incorreta.
-3. <p>
-**Aplicativo Associado: **
+3. Acesse o cadastro do produto indicado
+4. Selecione o bloco "Tributos"
+5. No campo "Código do NCM / TIPI" insira o código indicado por sua contabilidade
+6. Clique em "Confirmar" para salvar a alteração
+7. Retorne ao cadastro da venda
+8. Clique com o botão direito do mouse sobre produto
+9. Selecione a opção "Nota Fiscal -> Calcular todos os Impostos" 
+10. Clique em "Sim" para continuar
+11. Clique em "Confirmar" para salvar as alterações
+12. Prossiga com a emissão da nota<p>
+**Aplicativo Associado: NFC-e**
 
 ## **Pergunta**
 1.Resposta

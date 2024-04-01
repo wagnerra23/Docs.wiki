@@ -410,11 +410,12 @@
 7. Clique em "Confirmar" para salvar o registro <p>
 **Aplicativo Associado: NFS-e**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Onde posso visualizar todos os processos que aconteceram na venda?**
+1. Acesse o cadastro da venda desejada
+2. Clique na aba "Atividade" 
+3. Dê duplo clique sobre as informações para abrir o histórico
+4. Após, basta clicar sobre o campo "Data" para ordenar os registros e acompanhar todas as alterações efetuadas <p>
+**Aplicativo Associado: Pedido de Venda, Proposta**
 
 ## **Pergunta**
 1.Resposta

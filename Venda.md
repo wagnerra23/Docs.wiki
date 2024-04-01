@@ -333,7 +333,8 @@
 11. Aberta a tela, clique em "Arquivo" e selecione a opção "Importar Xml" 
 12. Selecione o xml correto 
 13. A seguir, a tela de consulta de venda será aberta
-14. Dê duplo clique na venda correta para vincular o xml<p>
+14. Dê duplo clique na venda correta para vincular o xml
+15. Após, basta acessar o cadastro da venda para visualizar o documento sem a marca de assinatura inválida<p>
 **Aplicativo Associado: NF-e**
 
 ## **Pergunta**

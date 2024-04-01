@@ -398,13 +398,17 @@
 8. Não é necessário o preenchimento do campo "Homologação"
 8. Clique em "Confirmar" para salvar as alterações e prossiga com a emissão da nota
 9. Importante: Dependendo da prefeitura, o número a ser informado no “Próximo Número” poderá ser próximo número sequencial de nota<p>
-**Aplicativo Associado: **
+**Aplicativo Associado: NFS-e**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Nota consta como "Não Autorizada" no sistema, porém está autorizada na prefeitura**
+1. Houve instabilidade na conexão que impossibilitou trazer o retorno da emissão
+2. Dependendo de sua prefeitura, é possível clicar sobre a nota não autorizada e utilizar uma das funções: 
+3. Consultar Por: Consultar NFS-e pelo RPS/ Consultar Lote / Consultar NFS-e Situação
+4. Importante lembrar que o funcionamento dessas funções dependem do WebService da prefeitura e ACBR 
+5. Caso não estejam funcionando, cheque o número da nota emitida no site da prefeitura
+6. Insira o número no campo "Nota Fiscal"
+7. Clique em "Confirmar" para salvar o registro <p>
+**Aplicativo Associado: NFS-e**
 
 ## **Pergunta**
 1.Resposta

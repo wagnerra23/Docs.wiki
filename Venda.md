@@ -346,17 +346,23 @@
 6. Finalizado o processo, a nota estará associada ao cadastro da venda<p>
 **Aplicativo Associado: NF-e**
 
-## **Emitida a nota fiscal incorretamente e ao tentar cancelar pelo cadastro da venda é retornado um erro.**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **É exibida mensagem de erro ao cancelar nota fiscal**
+1. O prazo para cancelamento estipulado pela SEFAZ para nota fiscal eletrônica (NF-e) é de 24 horas após a emissão
+2. Para nota fiscal de consumidor (NFC-e), o prazo é de 30 minutos
+2. Caso a nota fiscal tenha sido emitida dentro deste tempo, efetue o cancelamento pelo menu fiscal
+3. Acesse o módulo “Fiscal” e clique em "Notas Fiscais"
+4. Uma vez aberta a tela, selecione a nota a ser cancelada
+5. Clique com o botão direito e utilize a opção "Cancelar Nota"
+6. Preencha os campos necessários e confirme o cancelamento
+7. Caso o prazo de emissão seja superior ao permitido, contate sua contabilidade<p>
+**Aplicativo Associado: NF-e, NFC-e**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Na emissão de nota fiscal é exibida a mensagem: A soma do valor das parcelas difere do total da fatura**
+1. Caso o valor dos produtos/serviços tenha sido alterado após a geração das parcelas, é necessário gerá-las novamente
+1. No cadastro da venda, acesse a aba "Financeiro"
+2. Clique sobre a opção "Gerar Parcelas"
+3. Confirme a alteração e prossiga com a emissão da nota<p>
+**Aplicativo Associado: NF-e, NFC-e**
 
 ## **Pergunta**
 1.Resposta

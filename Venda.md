@@ -277,7 +277,7 @@
 18. Selecione a aba "Tributação - Dados Fiscais e Impostos"
 19. Marque a opção "Não Recalcular Impostos na Impressão da Nota"
 20. Confirme a alteração e repita o processo nos produtos desejados
-21. Por fim, prossiga com a emissão da nota
+21. Por fim, prossiga com a emissão da nota<p>
 **Aplicativo Associado: NF-e, NFC-e**
 
 ## **Na emissão da nota fiscal é exibida a mensagem: Falha na validação dos dados da nota: <det nItem ='1'> Código NCM Nenhum valor informado ou Conteúdo inválido**
@@ -316,14 +316,25 @@
 17. Feitas as correções, retorne ao cadastro da venda
 18. Mude o campo "Tipo", confirme e alterne novamente para o tipo de venda correto para que as informações sejam atualizadas
 19. Após, na aba "Produtos/Serviços" clique com o botão direito do mouse e selecione a opção → Nota Fiscal → Calcular todos os impostos
-20. Preenchidos os campos, basta prosseguir com a emissão
+20. Preenchidos os campos, basta prosseguir com a emissão<p>
 **Aplicativo Associado: NF-e, NFC-e**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Após a emissão da nota, a mesma está como autorizada, porém aparece “Assinatura Inválida”**
+1. No momento da emissão ocorreu alguma instabilidade na conexão com a SEFAZ
+2. Primeiramente é necessário verificar se foi gerado o protocolo de emissão
+3. No cadastro da venda acesse a aba “Nota Fiscal”
+4. Localize no grid de informações o ícone “*”
+5. Habilite o campo “Protocolo” clicando sobre ele
+6. Caso a nota esteja como autorizada e este campo estiver preenchido, o documento é válido
+7. É possível acessar o site da SEFAZ e baixar o arquivo xml para importar no sistema sem a marca de assinatura Inválida
+8. Faça a exclusão da nota com a marca de assinatura inválida através do botão direito “Deletar”
+9. Posteriormente, clique sobre o menu Fiscal
+10. Acesse a opção "Notas Fiscais"
+11. Aberta a tela, clique em "Arquivo" e selecione a opção "Importar Xml" 
+12. Selecione o xml correto 
+13. A seguir, a tela de consulta de venda será aberta
+14. Dê duplo clique na venda correta para vincular o xml<p>
+**Aplicativo Associado: NF-e**
 
 ## **Pergunta**
 1.Resposta

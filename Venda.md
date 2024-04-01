@@ -346,7 +346,7 @@
 6. Finalizado o processo, a nota estará associada ao cadastro da venda<p>
 **Aplicativo Associado: NF-e**
 
-## **Pergunta**
+## **Emitida a nota fiscal incorretamente e ao tentar cancelar pelo cadastro da venda é retornado um erro.**
 1.Resposta
 2.
 3.<p>

@@ -337,11 +337,14 @@
 15. Após, basta acessar o cadastro da venda para visualizar o documento sem a marca de assinatura inválida<p>
 **Aplicativo Associado: NF-e**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Nota fiscal é exibida na consulta de nota, porém não aparece no cadastro da venda**
+1. Acesse o módulo “Fiscal” e localize a opção “Notas Fiscais”
+2. Aberta a tela de consulta de notas fiscais selecione a nota desejada
+3. Clique com o botão direito do mouse e escolha a opção “Vincular Venda”
+4. A seguir será aberta a tela de consulta de venda 
+5. Dê duplo clique sobre a venda a qual a nota será vinculada 
+6. Finalizado o processo, a nota estará associada ao cadastro da venda<p>
+**Aplicativo Associado: NF-e**
 
 ## **Pergunta**
 1.Resposta

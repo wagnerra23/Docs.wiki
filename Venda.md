@@ -63,7 +63,7 @@
 **Aplicativo Associado: Produto**
 
 ## **Na venda não é possível inserir as medidas no produto/serviço**
-1. Checar no “Cadastro do Produto” qual é a unidade de medida do produto
+1. Cheque no “Cadastro do Produto” qual é a unidade de medida do produto
 2. Caso ele esteja em outra unidade de medida, é recomendável realizar um novo cadastro com a unidade desejada, evitando assim divergências no estoque
 3. Caso ainda não apareçam os campos, ir no módulo “Produto” e acessar a tela de “Unidades”
 4. Abra o “Cadastro da Unidade” desejada e cheque se os campos de medida desejados estão marcados
@@ -238,7 +238,7 @@
 
 ## **Cancelei a nota fiscal e preciso emitir outra na mesma venda**
 1. Após o cancelamento, no cadastro da venda clique sobre a nota com o botão direito do mouse
-2. Selecione a opção “Consultar na Sefaz” para registrar como último evento o cancelamento da nota
+2. Selecione a opção “Consultar na SEFAZ” para registrar como último evento o cancelamento da nota
 3. Remova o número do campo "Nota Fiscal"
 4. Clique em "Confirmar"
 5. Realize as alterações desejadas e prossiga com a emissão da nota<p>
@@ -281,7 +281,7 @@
 **Aplicativo Associado: NF-e, NFC-e**
 
 ## **Na emissão da nota fiscal é exibida a mensagem: Falha na validação dos dados da nota: <det nItem ='1'> Código NCM Nenhum valor informado ou Conteúdo inválido**
-1. Algum produto está sem o código NCM exigido na emissão da nota pela Sefaz
+1. Algum produto está sem o código NCM exigido na emissão da nota pela SEFAZ
 2. O parâmetro "nItem" informa qual item da venda está com a informação faltante ou incorreta.
 3. Acesse o cadastro do produto indicado
 4. Selecione o bloco "Tributos"
@@ -297,7 +297,7 @@
 **Aplicativo Associado: NF-e, NFC-e**
 
 ## ** Na emissão da nota fiscal é exibida a mensagem: Falha na validação dos dados da nota: <det nItem ='1'> CFOP Nenhum valor informado ou Conteúdo inválido**
-1. Algum produto está sem a informação do CFOP exigida na emissão pela Sefaz
+1. Algum produto está sem a informação do CFOP exigida na emissão pela SEFAZ
 2. O parâmetro nItem informa qual item da venda está com a informação faltante ou incorreta
 3. Neste caso algumas verificações precisam ser efetuadas
 4. Acesse o cadastro do produto e clique sobre o bloco "Tributos"
@@ -330,7 +330,7 @@
 8. Faça a exclusão da nota com a marca de assinatura inválida através do botão direito “Deletar”
 9. Posteriormente, acesse o módulo "Fiscal"
 10. Selecione a opção "Notas Fiscais"
-11. Aberta a tela, clique em "Arquivo" e selecione a opção "Importar Xml" 
+11. Aberta a tela, clique em "Arquivo" e selecione a opção "Importar XML" 
 12. Selecione o xml correto 
 13. A seguir, a tela de consulta de venda será aberta
 14. Dê duplo clique na venda correta para vincular o xml
@@ -387,10 +387,17 @@
 6. Clique novamente em "Confirmar", no painel direito da tela para salvar o registro<p>
 **Aplicativo Associado: NF-e, NFS-e, NFC-e**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
+## **Ao emitir uma nota fiscal de serviço é retornada a mensagem: “Número de lote já informado.”**
+1. Acesse o site de sua prefeitura
+2. Verifique qual foi o último número de RPS enviado
+3. Posteriormente, acesse a ordem de serviço
+4. Remova o número do campo “Nota Fiscal”
+5. Selecione a aba “NFSe”e clique no botão "Configurar" 
+6. Após a abertura da tela selecione a opção “Próximo Número”
+7. No campo “NFSe”, com base na verificação de numeração realizada no site da prefeitura, insira qual será o próximo número de RPS
+8. Não é necessário o preenchimento do campo "Homologação"
+8. Clique em "Confirmar" para salvar as alterações e prossiga com a emissão da nota
+9. Importante: Dependendo da prefeitura, o número a ser informado no “Próximo Número” poderá ser próximo número sequencial de nota<p>
 **Aplicativo Associado: **
 
 ## **Pergunta**

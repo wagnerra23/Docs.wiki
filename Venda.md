@@ -373,17 +373,19 @@
 6. No campo "Consumidor Final" faça o ajuste, caso necessário<p>
 **Aplicativo Associado: NF-e, NFC-e, NFS-e, Contatos**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **No cadastro da venda, acessando os produtos, qual é a função da opção "Não recalcular impostos na impressão da nota" ?**
+1. Utilizada quando a tributação é inserida manualmente no produto
+2. Uma vez marcada, garante que os dados não sejam substituídos pelos que estão configurados na natureza de operação<p>
+**Aplicativo Associado: NF-e, NFC-e**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Como agrupar vendas já faturadas somente para a emissão da nota fiscal?**
+1. Certifique-se que as vendas sejam do mesmo cliente
+2. Abra a consulta de venda e selecione as vendas desejadas
+3. Clique sobre a opção "Nota Fiscal"
+4. Informe ao menos o tipo da venda para prosseguir com o agrupamento
+5. Clique em "Confirmar" para finalizar o agrupamento
+6. Clique novamente em "Confirmar", no painel direito da tela para salvar o registro<p>
+**Aplicativo Associado: NF-e, NFS-e, NFC-e**
 
 ## **Pergunta**
 1.Resposta

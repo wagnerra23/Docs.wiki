@@ -278,7 +278,7 @@
 19. Marque a opção "Não Recalcular Impostos na Impressão da Nota"
 20. Confirme a alteração e repita o processo nos produtos desejados
 21. Por fim, prossiga com a emissão da nota
-**Aplicativo Associado: NFC-e**
+**Aplicativo Associado: NF-e, NFC-e**
 
 ## **Na emissão da nota fiscal é exibida a mensagem: Falha na validação dos dados da nota: <det nItem ='1'> Código NCM Nenhum valor informado ou Conteúdo inválido**
 1. Algum produto está sem o código NCM exigido na emissão da nota pela Sefaz
@@ -294,7 +294,7 @@
 11. Esse processo atualiza as informações do produto na venda
 11. Clique em "Confirmar" para salvar as alterações
 12. Prossiga com a emissão da nota<p>
-**Aplicativo Associado: NFC-e**
+**Aplicativo Associado: NF-e, NFC-e**
 
 ## ** Na emissão da nota fiscal é exibida a mensagem: Falha na validação dos dados da nota: <det nItem ='1'> CFOP Nenhum valor informado ou Conteúdo inválido**
 1. Algum produto está sem a informação do CFOP exigida na emissão pela Sefaz
@@ -316,9 +316,8 @@
 17. Feitas as correções, retorne ao cadastro da venda
 18. Mude o campo "Tipo", confirme e alterne novamente para o tipo de venda correto para que as informações sejam atualizadas
 19. Após, na aba "Produtos/Serviços" clique com o botão direito do mouse e selecione a opção → Nota Fiscal → Calcular todos os impostos
-20. Preenchidos os campos, basta prosseguir com a emissão<p>
-
-**Aplicativo Associado: **
+20. Preenchidos os campos, basta prosseguir com a emissão
+**Aplicativo Associado: NF-e, NFC-e**
 
 ## **Pergunta**
 1.Resposta

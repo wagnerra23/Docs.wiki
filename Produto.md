@@ -19,15 +19,16 @@
 5. E com duplo clique sobre a venda desejada, seu cadastro será aberto<p>
 **Aplicativo Associado: Venda, Pedido de Venda, Proposta**
 
-## **Pergunta?**
-1. aaa
-2. aaaa<p>
-**Aplicativo Associado: **
+## **Como cadastrar o código NCM no produto quando ele não aparece na lista?**
+1. Feche a tela de consulta de NCM
+2. Digite o código desejado no campo “Código do NCM” do cadastro do produto
+3. Clique em “Confirmar” para salvar a alteração. <p>
 
-## **Pergunta?**
-1. aaa
-2. aaaa<p>
-**Aplicativo Associado: **
+## **Porque as alterações nos campos da consulta de produto não estão salvando?**
+1. A configuração do grid de informação é salva no momento em que a tela é fechada
+2. Caso existam duas telas de consulta abertas e a modificação tenha sido realizada na primeira tela e esta seja fechada 
+3. A configuração que valerá será a da segunda tela, que será a última a ser fechada
+4. Portanto, é necessário que seja aberta apenas uma tela para a realização da configuração do grid de informações<p>
 
 ## **Pergunta?**
 1. aaa

@@ -418,11 +418,13 @@
 4. Após, basta clicar sobre o campo "Data" para ordenar os registros e acompanhar todas as alterações efetuadas <p>
 **Aplicativo Associado: Pedido de Venda, Proposta**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Como inserir informações sobre o frete na nota fiscal?**
+1. No cadastro da venda acesse a aba “Nota Fiscal”
+2. Abaixo dos “Dados Adicionais” são exibidos os campos referentes as informações de frete
+3. No campo "Código" clique no botão "..." para selecionar o cadastro da transportadora 
+4. Caso a transportadora não esteja cadastrada no sistema efetue o cadastro acessando o módulo "Contatos" através da opção "Cadastro de Pessoas" 
+5. Preencha os campos necessários e prossiga com a emissão<p>
+**Aplicativo Associado: NF-e**
 
 ## **Pergunta**
 1.Resposta

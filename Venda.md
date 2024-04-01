@@ -426,11 +426,11 @@
 5. Preencha os campos necessários e prossiga com a emissão<p>
 **Aplicativo Associado: NF-e**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## ** Ao emitir nota de devolução consta que a chave de acesso é inválida**
+1. No cadastro da venda acesse a aba “Nota Fiscal”
+2. Verifique se no campo “NF Referência” não existem espaços entre os números 
+3. E se a chave foi digitada corretamente, com os 44 dígitos<p>
+**Aplicativo Associado: NF-e**
 
 ## **Pergunta**
 1.Resposta

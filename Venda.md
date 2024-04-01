@@ -328,8 +328,8 @@
 6. Caso a nota esteja como autorizada e este campo estiver preenchido, o documento é válido
 7. É possível acessar o site da SEFAZ e baixar o arquivo xml para importar no sistema sem a marca de assinatura Inválida
 8. Faça a exclusão da nota com a marca de assinatura inválida através do botão direito “Deletar”
-9. Posteriormente, clique sobre o menu Fiscal
-10. Acesse a opção "Notas Fiscais"
+9. Posteriormente, acesse o módulo "Fiscal"
+10. Selecione a opção "Notas Fiscais"
 11. Aberta a tela, clique em "Arquivo" e selecione a opção "Importar Xml" 
 12. Selecione o xml correto 
 13. A seguir, a tela de consulta de venda será aberta

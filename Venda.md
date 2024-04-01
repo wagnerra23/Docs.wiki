@@ -199,8 +199,9 @@
 3. Corrija a informação no cadastro do cliente e confirme antes de fechar o cadastro
 4. Retorne ao cadastro da venda
 5. Acesse a aba “Destinatário(Cliente)"
-6. Selecione a opção “Atualizar Pelo Cadastro” para atualizar a informação do cliente na venda
-7. Clique em "Confirmar" para salvar a alteração e prossiga com a emissão<p>
+6. Clique em "Alterar"
+7. Após, selecione a opção “Atualizar Pelo Cadastro” para atualizar a informação do cliente na venda
+8. Clique em "Confirmar" para salvar a alteração e prossiga com a emissão<p>
 **Aplicativo Associado: NF-e, NFS-e**
 
 ## **Ao emitir a nota fiscal, é retornado o erro “Out of Memory”**

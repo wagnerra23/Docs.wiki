@@ -364,11 +364,14 @@
 3. Confirme a alteração e prossiga com a emissão da nota<p>
 **Aplicativo Associado: NF-e, NFC-e**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **No cadastro da venda, antes de emitir a nota o campo "Consumidor Final" é alterado para “N”**
+1. A informação é encontrada no cadastro do cliente
+2. Acesse o módulo contatos
+3. Selecione a opção "Consulta de Pessoas"
+4. Localize o cadastro desejado e dê duplo clique para abrí-lo
+5. Acesse a aba "Dados Adicionais"
+6. No campo "Consumidor Final" faça o ajuste, caso necessário<p>
+**Aplicativo Associado: NF-e, NFC-e, NFS-e, Contatos**
 
 ## **Pergunta**
 1.Resposta

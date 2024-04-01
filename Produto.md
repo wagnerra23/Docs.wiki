@@ -30,10 +30,14 @@
 3. A configuração que valerá será a da segunda tela, que será a última a ser fechada
 4. Portanto, é necessário que seja aberta apenas uma tela para a realização da configuração do grid de informações<p>
 
-## **Pergunta?**
-1. aaa
-2. aaaa<p>
-**Aplicativo Associado: **
+## **Os arquivos inseridos na aba anexos no cadastro do produto não estão aparecendo nas outras máquinas**
+1. Acesse a aba “Anexos” do cadastro do produto
+2. Clique no ícone de engrenagem para exibir as configurações dos anexos
+3. Verifique se a opção “Pasta na Rede” está selecionada
+4. E se no campo “caminho server” está especificado o caminho da pasta no servidor onde serão salvos os arquivos
+5. Exemplo do caminho: “NOMEOUIPSERVIDOR:C:\WR Sistema\Fotos\”
+6. Realize os ajustes necessários e clique em "Tentar Conectar" para testar a conexão<p>
+**Aplicativo Associado: Anexos**
 
 ## **Pergunta?**
 1. aaa

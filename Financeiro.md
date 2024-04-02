@@ -2,7 +2,7 @@
 1. Para remover o status de ativo previsão clique sobre o lançamento desejado
 2. Com o botão direito do mouse selecione a opção "Reativar Lançamento"<p>
 
- ## **Como visualizar as informações de uma parcela:**
+ ## **Como visualizar as informações de uma parcela?**
 1. Selecione o lançamento desejado
 2. Clique com o botão direito para acessar a opção "Histórico do Lançamento"
 3. Uma tela com todas as modificações realizadas no lançamento será exibida
@@ -23,11 +23,258 @@
 2. Para alterar essa regra, acesse as configurações no ícone de engrenagem no canto superior direito da tela do "Financeiro"
 3. Na aba "Financeiro", ajuste a configuração "Recebimento – Permitir Recebimento de parcela" conforme necessário<p>
 
-### **Titulo**
-1.
+## **Pergunta**
+1.Resposta
 2.
-3.
-4.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
+## **Pergunta**
+1.Resposta
+2.
+3.<p>
+**Aplicativo Associado: **
+
 
 
 

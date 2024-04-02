@@ -24,7 +24,7 @@
 ### **Mensagem ao tentar receber uma parcela: "Há parcelas anteriores a serem recebidas"**
 1. As parcelas devem ser recebidas na sequência de criação
 2. Para alterar essa regra, acesse as configurações no ícone de engrenagem no canto superior direito da tela do "Financeiro"
-3. Na aba "Financeiro" localize a opção "Recebimento – Permitir Recebimento de parcela"
+3. Na aba "Financeiro" localize a opção "Recebimento – Permitir Recebimento de parcelas de vendas que tenham parcelas anteriores não pagas"
 4. Marque a opção para permitir o recebimento fora de sequência das parcelas 
 5. Feche a tela para salvar a alteração realizada<p>
 

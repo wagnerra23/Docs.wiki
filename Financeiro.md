@@ -15,8 +15,9 @@
 4. Confira a conta selecionada e o tipo de data (Emissão/Pagamento/Vencimento) nos filtros da parte inferior esquerda da tela <p>
 
 ### **Alterações dos campos da tela do financeiro não são salvas**
-1. A configuração do grid é salva ao fechar a tela. Se duas telas estiverem abertas, a última a ser fechada terá sua configuração mantida
-2. Abra apenas uma tela de consulta para realizar e salvar configurações do grid de informações<p>
+1. A configuração do grid é salva ao fechar a tela
+2. Se duas telas estiverem abertas, a última a ser fechada terá sua configuração mantida
+3. Abra apenas uma tela de consulta para realizar e salvar configurações do grid de informações<p>
 
 ### **Mensagem ao tentar receber uma parcela: "Há parcelas anteriores a serem recebidas"**
 1. As parcelas devem ser recebidas na sequência de criação

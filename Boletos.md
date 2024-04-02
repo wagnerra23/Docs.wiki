@@ -7,8 +7,9 @@
 6. Localize o campo “Nº Sequencial de Remessa”
 7. Informe o último número de remessa enviado
 8. Confirme o cadastro e gere uma nova remessa <p>
+**Aplicativo Associado: Financeiro**
 
-## **Pergunta**
+## **O arquivo de remessa já foi gerado, mas preciso alterar a data de vencimento dos boletos**
 1.Resposta
 2.
 3.<p>

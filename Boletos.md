@@ -44,7 +44,7 @@
 14. Por fim basta enviar o arquivo ao banco
 
 0.3 Caso a remessa tenha sido apenas "Confirmada", siga os passos abaixo:
-1.
+1. Pendente!!!!
 2.
 3.
 4.

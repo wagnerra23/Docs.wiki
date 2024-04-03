@@ -6,7 +6,8 @@
 3. No painel localizado ao lado direito da tela clique em “Opções de Consulta”
 4. No campo “Status” selecione a opção “TODOS” para procurar por parcelas excluídas
 5. Clique em "F1- Pesquisar" e faça a análise dos lançamentos
-6. Compare os lançamentos do financeiro com os exibidos no caixa com base no campo “documento” para identificar a divergência<p>
+6. Compare os lançamentos do financeiro com as vendas efetuadas e parcelas no caixa para identificar a divergência
+7. Uma forma de realizar o cruzamento de informações é utilizar o campo documento<p>
 **Aplicativo Associado: Financeiro**
 
 ## **Ao realizar um novo lançamento no caixa, é exibida a mensagem: Não existe saldo suficiente para o lançamento**

@@ -49,8 +49,10 @@
 1. Acesse a aba “Anexos” no cadastro de pessoa
 2. Clique no ícone de engrenagem para exibir as configurações dos anexos
 3. Verifique se a opção “Pasta na Rede” está selecionada
-4. <p>
-**Aplicativo Associado: **
+4. E se no campo “caminho server” está especificado o caminho da pasta no servidor onde serão salvos os arquivos
+5. Exemplo do caminho: “NOMEOUIPSERVIDOR:C:\WR Sistema\Fotos\”
+6. Realize os ajustes necessários e clique em "Tentar Conectar" para testar a conexão<p>
+**Aplicativo Associado: Anexos**
 
 ## **Pergunta**
 1.Resposta

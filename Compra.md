@@ -4,7 +4,7 @@
 2. Verifique se a opção de “Enviar Estoque” foi marcada 
 3. Verifique se a nota foi finalizada
 4. Caso o botão "Finalizar" seja exibido, a nota ainda está em aberto
-5. Finalize o processo
+5. Finalize a nota
 6. Caso a nota esteja finalizada e a opção "Enviar Estoque" esteja desmarcada siga o passo abaixo
 7. Clique em "Cancelar Finalização"
 8. Marque a opção "Enviar Estoque"
@@ -23,11 +23,17 @@
 10. Realize a alteração do valor de venda do produto<p>
 **Aplicativo Associado: Produto**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **A parcela da nota de compra não está no financeiro**
+1. Abra o cadastro da compra
+2. Acesse a aba "Forma de Pagamento"
+2. Verifique se a opção de “Enviar as parcelas desta nota para o Financeiro ao Finalizar” foi marcada 
+3. Verifique se a nota foi finalizada
+4. Caso o botão "Finalizar" seja exibido, a nota ainda está em aberto
+5. Finalize a nota
+6. Caso a nota esteja finalizada e a opção "Enviar as parcelas desta nota para o Financeiro ao Finalizar" esteja desmarcada siga o passo abaixo
+7. Clique em "Cancelar Finalização"
+8. Marque a opção "Enviar as parcelas desta nota para o Financeiro ao Finalizar"
+9. Finalize a nota novamente<p>
 
 ## **Pergunta**
 1.Resposta

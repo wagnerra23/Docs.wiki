@@ -38,11 +38,12 @@
 ## **Na nota de compra, como manter o valor de custo como valor de venda dos produtos?**
 1. Basta preencher o campo “Margem” com o valor “0” para que o sistema insira como valor de venda o valor de custo do produto<p>
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Alterações dos campos na consulta de compra não estão salvando**
+1. A configuração do grid de informações é salva ao fechar a tela
+2. Se duas telas estiverem abertas, a última a ser fechada terá sua configuração mantida
+3. Abra apenas uma tela de consulta de compra
+4. Realize a modificação necessária
+5. Feche a tela para salvar a configuração realizada<p>
 
 ## **Pergunta**
 1.Resposta

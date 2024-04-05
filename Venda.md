@@ -442,13 +442,17 @@
 7. Selecione o item desejado e clique na seta para cima para removê-lo
 8. Posteriormente basta conferir as informações e realizar a emissão da nota
 9. Importante lembrar que esta venda não pode ser faturada para evitar a duplicação de valores no financeiro<p>
-**Aplicativo Associado: NF-e**
+**Aplicativo Associado: NF-e, Boleto**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Como parcelar uma venda já faturada, onde não é possível cancelar o faturamento?**
+1. Não sendo possível alterar vendas faturadas, é necessário ajustar a parcela diretamente no "Financeiro"
+2. Localize a parcela  
+3. Clique com o botão direito do mouse sobre ela e selecione a opção "Duplicar/Dividir Conta" 
+4. Uma vez aberta a tela, selecione a opção “Dividir Parcela”
+5. Informe o número de parcelas e preencha os demais campos
+6. Clique em "Gerar Parcelas" e confira as informações
+7. Finalize o processo através do botão "Confirmar"<p>
+**Aplicativo Associado: Financeiro**
 
 ## **Pergunta**
 1.Resposta

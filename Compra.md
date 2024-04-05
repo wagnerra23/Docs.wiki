@@ -45,10 +45,11 @@
 4. Realize a modificação necessária
 5. Feche a tela para salvar a configuração realizada<p>
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
+## **Os arquivos inseridos na aba anexos não estão aparecendo nas outras máquinas**
+1. Acesse a aba “Anexos” no cadastro de pessoa
+2. Clique no ícone de engrenagem para exibir as configurações dos anexos
+3. Verifique se a opção “Pasta na Rede” está selecionada
+4. <p>
 **Aplicativo Associado: **
 
 ## **Pergunta**

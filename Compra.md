@@ -1,10 +1,14 @@
 
 ## **Os produtos da nota de compra não deram entrada em estoque**
-1. 
-1. A opção de “Enviar Estoque” não foi marcada 
-2. Neste caso é necessário cancelar a finalização da nota
-3. E marcar a opção “Enviar Estoque”
-4. Posteriormente, clique em “Finalizar Compra” para fechar a nota e enviar os produtos ao estoque<p>
+1. Abra o cadastro da compra
+2. Verifique se a opção de “Enviar Estoque” foi marcada 
+3. Verifique se a nota foi finalizada
+4. Caso o botão "Finalizar" seja exibido, a nota ainda está em aberto
+5. Finalize o processo
+6. Caso a nota esteja finalizada e a opção "Enviar Estoque" esteja desmarcada siga o passo abaixo
+7. Clique em "Cancelar Finalização"
+8. Marque a opção "Enviar Estoque"
+9. Finalize a nota novamente<p>
 
 ## **Não é possível mudar  preço de venda no produto na nota de compra**
 1.  O produto está com a opção “Manter Margem na Importação” habilitada

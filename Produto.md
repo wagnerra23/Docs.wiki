@@ -24,11 +24,12 @@
 2. Digite o código desejado no campo “Código do NCM” do cadastro do produto
 3. Clique em “Confirmar” para salvar a alteração. <p>
 
-## **Porque as alterações nos campos da consulta de produto não estão salvando?**
-1. A configuração do grid de informação é salva no momento em que a tela é fechada
-2. Caso existam duas telas de consulta abertas e a modificação tenha sido realizada na primeira tela e esta seja fechada 
-3. A configuração que valerá será a da segunda tela, que será a última a ser fechada
-4. Portanto, é necessário que seja aberta apenas uma tela para a realização da configuração do grid de informações<p>
+## **As alterações nos campos da consulta de produto não estão salvando?**
+1. A configuração do grid de informações é salva ao fechar a tela
+2. Se duas telas estiverem abertas, a última a ser fechada terá sua configuração mantida
+3. Abra apenas uma tela de consulta de produto
+4. Realize a modificação necessária
+5. Feche a tela para salvar a configuração realizada<p>
 
 ## **Os arquivos inseridos na aba anexos no cadastro do produto não estão aparecendo nas outras máquinas**
 1. Acesse a aba “Anexos” do cadastro do produto

@@ -5,7 +5,7 @@
 3. Verifique se a nota foi finalizada
 4. Caso o botão "Finalizar" seja exibido, a nota ainda está em aberto
 5. Finalize a nota
-6. Caso a nota esteja finalizada e a opção "Enviar Estoque" esteja desmarcada siga o passo abaixo
+6. Caso a nota esteja finalizada e a opção "Enviar Estoque" esteja desmarcada siga os passos abaixo
 7. Clique em "Cancelar Finalização"
 8. Marque a opção "Enviar Estoque"
 9. Finalize a nota novamente<p>
@@ -30,7 +30,7 @@
 3. Verifique se a nota foi finalizada
 4. Caso o botão "Finalizar" seja exibido, a nota ainda está em aberto
 5. Finalize a nota
-6. Caso a nota esteja finalizada e a opção "Enviar as parcelas desta nota para o Financeiro ao Finalizar" esteja desmarcada siga o passo abaixo
+6. Caso a nota esteja finalizada e a opção "Enviar as parcelas desta nota para o Financeiro ao Finalizar" esteja desmarcada siga os passos abaixo
 7. Clique em "Cancelar Finalização"
 8. Marque a opção "Enviar as parcelas desta nota para o Financeiro ao Finalizar"
 9. Finalize a nota novamente<p>

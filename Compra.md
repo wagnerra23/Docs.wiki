@@ -35,11 +35,8 @@
 8. Marque a opção "Enviar as parcelas desta nota para o Financeiro ao Finalizar"
 9. Finalize a nota novamente<p>
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Na nota de compra, como manter o valor de custo como valor de venda dos produtos?**
+1. Basta preencher o campo “Margem” com o valor “0” para que o sistema insira como valor de venda o valor de custo do produto<p>
 
 ## **Pergunta**
 1.Resposta

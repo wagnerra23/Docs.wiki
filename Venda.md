@@ -432,11 +432,17 @@
 3. E se a chave foi digitada corretamente, com os 44 dígitos<p>
 **Aplicativo Associado: NF-e**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Preciso emitir nota somente dos produtos de uma venda com produtos e serviços onde já foi encaminhado o boleto ao cliente**
+1. É possível duplicar o pedido e remover o serviço para emitir a nota dos produtos 
+2. No cadastro da venda clique no botão "Menu"
+3. Selecione a opção "Duplicar Pedido"
+4. Clique em "Sim" para confirmar a duplicação do registro
+5. Aberta a tela, defina ao menos o "Tipo de Venda" e confirme para prosseguir
+6. Com o pedido duplicado, clique em "Confirmar" no painel direito da tela para salvar o novo registro
+7. Selecione o item desejado e clique na seta para cima para removê-lo
+8. Posteriormente basta conferir as informações e realizar a emissão da nota
+9. Importante lembrar que esta venda não pode ser faturada para não ocorrer duplicação de valores no financeiro<p>
+**Aplicativo Associado: NF-e**
 
 ## **Pergunta**
 1.Resposta

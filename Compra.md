@@ -1,5 +1,6 @@
 
-## **Após finalizar nota de compra os produtos não deram entrada no estoque**
+## **Os produtos da nota de compra não deram entrada em estoque**
+1. 
 1. A opção de “Enviar Estoque” não foi marcada 
 2. Neste caso é necessário cancelar a finalização da nota
 3. E marcar a opção “Enviar Estoque”

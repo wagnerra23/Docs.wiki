@@ -10,7 +10,7 @@
 8. Marque a opção "Enviar Estoque"
 9. Finalize a nota novamente<p>
 
-## **Não é possível mudar  preço de venda no produto na nota de compra**
+## **Não é possível alterar o preço de venda do produto na nota de compra**
 1.  O produto está com a opção “Manter Margem na Importação” habilitada
 2. Neste caso, a margem definida na última compra será aplicada sobre o valor de custo, impossibilitando elevar ou diminuir  o seu valor de venda
 3. Para impedir a limitação do preço de venda siga o caminho a seguir

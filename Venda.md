@@ -441,7 +441,7 @@
 6. Com o pedido duplicado, clique em "Confirmar" no painel direito da tela para salvar o novo registro
 7. Selecione o item desejado e clique na seta para cima para removê-lo
 8. Posteriormente basta conferir as informações e realizar a emissão da nota
-9. Importante lembrar que esta venda não pode ser faturada para não ocorrer duplicação de valores no financeiro<p>
+9. Importante lembrar que esta venda não pode ser faturada para evitar a duplicação de valores no financeiro<p>
 **Aplicativo Associado: NF-e**
 
 ## **Pergunta**

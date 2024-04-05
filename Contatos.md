@@ -3,10 +3,12 @@
 2. Acessando-a e dando duplo clique sobre o registro será exibido todo o histórico do cadastro do cliente
 3. Incluindo o usuário responsável pelas modificações.<p>
 
-## **Alterei os campos da tela de consulta de pessoas, mas não salvou.**
-1. A configuração do grid de informação é salva no momento em que a tela é fechada
-2. Caso existam duas telas de consulta abertas e a modificação tenha sido realizada na primeira tela, a configuração que valerá será a da segunda tela, que será a última a ser fechada.
-3. Portanto, é necessário que seja aberta apenas uma tela para a realização da configuração do grid de informações<p>
+## **As alterações dos campos da tela de consulta de pessoas não estão salvando**
+1. A configuração do grid de informações é salva ao fechar a tela
+2. Se duas telas estiverem abertas, a última a ser fechada terá sua configuração mantida
+3. Abra apenas uma tela de consulta de pessoas
+4. Realize a modificação necessária
+5. Feche a tela para salvar a configuração realizada<p>
 
 ## **Os arquivos inseridos na aba anexos não estão aparecendo nas outras máquinas.**
 1. Na aba "Anexos" clique no ícone de engrenagem para serem exibidas as configurações

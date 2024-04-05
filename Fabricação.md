@@ -1,8 +1,8 @@
-## ****
+## **Prgunta**
 1. 
 2.
 3.<p>
-**Aplicativo Associado: **
+**Aplicativo Associado:**
 
 ## **No cadastro da composição existe o item "Diferença de valor"**
 1. O valor total da composição consiste na soma dos valores de venda de todas as matérias-primas

@@ -9,8 +9,10 @@
 2. Retire o equipamento da energia
 3. Aguarde alguns segundos e ligue novamente
 4. Tente realizar uma impressão de teste de sua impressora
-5. Caso não esteja imprimindo contate o suporte técnico do equipamento<p>
-**Aplicativo Associado: Venda, Pedido de Venda, Orçamento, Folha de Pagamento, Ficha-Ponto, Balanço, Financeiro, Código de Barras, **
+5. Se a impressão de teste não ocorrer, contate o suporte técnico do equipamento
+6. Caso a página de teste esteja imprimindo normalmente, efetue a impressão no sistema
+7. Não sendo possível imprimir pelo sistema, acione o suporte pelo número: (48) 3301-0200<p>
+**Aplicativo Associado: Venda, Pedido de Venda, Orçamento, Folha de Pagamento, Ficha-Ponto, Balanço, Financeiro, Código de Barras, NF-e, FNS-e, NFC-e**
 
 ## **Pergunta**
 1. 

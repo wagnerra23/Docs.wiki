@@ -14,11 +14,9 @@
 7. Não sendo possível imprimir pelo sistema, acione o suporte pelo número: (48) 3301-0200<p>
 **Aplicativo Associado: Venda, Pedido de Venda, Orçamento, Folha de Pagamento, Ficha-Ponto, Balanço, Financeiro, Código de Barras, NF-e, FNS-e, NFC-e**
 
-## **Pergunta**
-1. 
-2.
-3.<p>
-**Aplicativo Associado: **
+## **Ao clicar sobre o botão "Confirmar" é exibida a mensagem: Chave já existente, não conseguiu confirmar**
+1. Entrar em contato com o suporte técnico através do número: (48) 3301-0200<p>
+**Aplicativo Associado: NF-e, NFS-e, NFC-e, Venda, Pedido de Venda, Produto, Compra, Fabricação, Produção, Sub-unidade, Pessoas, Agendamento, Tabela de Preço, Markup, Financeiro, Caixa, Recebimento, Comissão, DRE, PDV, Mecânica, Crédito de Cliente, Equipamentos, Planejamento, Projeto, Fluxo de Produto, Boletos, Contratos, Centro de Custo, Balanço Patrimonial, Estoque, Código de Barras, Lote, Variação, Múltiplos Estoques, Patrimônio, Proposta, Email em Massa, SPED, SINTEGRA, Folha de Pagamento, Funcionários, Ficha-Ponto, PAF, Ocorrências, Rateio, Boletos Eventuais, Equipamentos Associado**
 
 ## **Pergunta**
 1.Resposta

@@ -18,10 +18,19 @@
 1. Entrar em contato com o suporte técnico através do número: (48) 3301-0200<p>
 **Aplicativo Associado: NF-e, NFS-e, NFC-e, Venda, Pedido de Venda, Produto, Compra, Fabricação, Produção, Sub-unidade, Pessoas, Agendamento, Tabela de Preço, Markup, Financeiro, Caixa, Recebimento, Comissão, DRE, PDV, Mecânica, Crédito de Cliente, Equipamentos, Planejamento, Projeto, Fluxo de Produto, Boletos, Contratos, Centro de Custo, Balanço Patrimonial, Estoque, Código de Barras, Lote, Variação, Múltiplos Estoques, Patrimônio, Proposta, Email em Massa, SPED, SINTEGRA, Folha de Pagamento, Funcionários, Ficha-Ponto, PAF, Ocorrências, Rateio, Boletos Eventuais, Equipamentos Associado**
 
-## **Pergunta**
-1.Resposta
-2.
-3.<p>
+## **Não estou conseguindo acessar o sistema**
+1. Primeiramente deve-se checar se a máquina do servidor está ligada
+2. Posteriormente, clique com o botão direito do mouse sobre a barra de tarefas e selecione a opção "Gerenciador de Tarefas"
+3. Aberta a tela, clique sobre a aba "Serviços"
+4. Busque por "Firebird" e verifique se na coluna "Status" o serviço está "Em execução"
+5. Caso esteja, clique sobre ele com o botão direito e utilize a opção "Reiniciar"
+6. Tente acessar o sistema e caso ainda não esteja abrindo, siga os passos abaixo
+7. Retorne ao servidor e clique sobre o menu "Iniciar" do Windows
+8. Digite "CMD" e clique "Enter" para abrir o prompt
+9. Aberta a tela, digite o comando "ipconfig"
+10. Localize a linha do "Endereço IPV4" para identificar o ip da máquina
+11. Copie esse número
+12.  <p>
 **Aplicativo Associado: **
 
 ## **Pergunta**

@@ -30,7 +30,11 @@
 9. Aberta a tela, digite o comando "ipconfig"
 10. Localize a linha do "Endereço IPV4" para identificar o ip da máquina
 11. Copie esse número
-12.  <p>
+12. Baixe o arquivo a seguir [Registro Banco de Dados](https://github.com/wagnerra23/Docs/blob/main/Caminho.reg)
+13. Clique com o botão direito sobre o arquivo e selecione a opção "Editar"
+14. Aberto o arquivo, localize a linha que inicia com "BANCO"="192.168.1.29
+15. Troque o ip do arquivo pelo ip da máquina do servidor
+16. Salve o arquivo<p>
 **Aplicativo Associado: **
 
 ## **Pergunta**
